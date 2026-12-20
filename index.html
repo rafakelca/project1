@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Untuk Lyraa 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="terkunci">
+
+  <!-- Halaman Login (muncul lebih dulu sebelum website utama) -->
+  <section class="login" id="login">
+    <div class="login-latar" aria-hidden="true">
+      <span class="kabut" style="--w:#8a1538"></span>
+      <span class="kabut" style="--w:#c2456f"></span>
+      <span class="kabut" style="--w:#5a0c25"></span>
+      <span class="kelopak" style="--l:6%;--d:0s;--t:11s">♥</span>
+      <span class="kelopak" style="--l:18%;--d:3s;--t:14s;--u:.8rem">✦</span>
+      <span class="kelopak" style="--l:31%;--d:6s;--t:12s;--u:1.3rem">♥</span>
+      <span class="kelopak" style="--l:46%;--d:1s;--t:15s;--u:.9rem">✦</span>
+      <span class="kelopak" style="--l:58%;--d:8s;--t:11s">♥</span>
+      <span class="kelopak" style="--l:72%;--d:4s;--t:13s;--u:1.5rem">♥</span>
+      <span class="kelopak" style="--l:85%;--d:7s;--t:12s;--u:.8rem">✦</span>
+      <span class="kelopak" style="--l:94%;--d:2s;--t:16s;--u:1.1rem">♥</span>
+      <span class="bintang" style="--x:12%;--y:18%;--d:0s">✦</span>
+      <span class="bintang" style="--x:82%;--y:12%;--d:1s;--u:1rem">✦</span>
+      <span class="bintang" style="--x:90%;--y:55%;--d:2s">✦</span>
+      <span class="bintang" style="--x:8%;--y:70%;--d:.5s;--u:1rem">✦</span>
+      <span class="bintang" style="--x:25%;--y:88%;--d:1.5s">✦</span>
+      <span class="bintang" style="--x:70%;--y:85%;--d:2.5s">✦</span>
+    </div>
+    <div class="login-kotak">
+      <!-- Ganti foto/video di bawah ini: taruh file di folder "foto" -->
+      <figure class="login-media">
+        <span>Foto / video</span>
+        <img src="foto/1.jpeg" alt="Foto login" onerror="this.remove()">
+        <video src="foto/login.mp4" autoplay muted loop playsinline onerror="this.remove()"></video>
+      </figure>
+
+      <h1>haiii<br>maniezkuu</h1>
+      <form id="form-login" autocomplete="off">
+        <div class="kal-wrap">
+          <button type="button" class="kal-trigger" id="buka-kal" aria-haspopup="true" aria-expanded="false">Pilih tanggal</button>
+          <div class="kalender kal-popup" id="kal-popup" hidden>
+            <div class="kal-kepala">
+              <button type="button" id="bln-prev" aria-label="Bulan sebelumnya">&#8249;</button>
+              <span id="bln-nama" aria-live="polite"></span>
+              <button type="button" id="bln-next" aria-label="Bulan berikutnya">&#8250;</button>
+            </div>
+            <div class="kal-hari"><span>Sen</span><span>Sel</span><span>Rab</span><span>Kam</span><span>Jum</span><span>Sab</span><span>Min</span></div>
+            <div class="kal-grid" id="kal-grid"></div>
+          </div>
+        </div>
+        <p class="login-error" id="login-error" role="alert"></p>
+        <button type="submit" class="tombol-kecil" aria-label="Login">Login</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Tirai peralihan antar halaman (efek berbeda tiap halaman) -->
+  <div class="tirai" id="tirai" aria-hidden="true">
+    <div class="tirai-isi"></div>
+    <span class="tirai-ikon" id="tirai-ikon"></span>
+  </div>
+
+  <header class="navbar">
+    <a href="#beranda" class="logo">Untuk Lyraa</a>
+    <nav>
+      <a href="#surat">Surat</a>
+      <a href="#momen">Momen</a>
+      <a href="#galeri">Galeri</a>
+    </nav>
+  </header>
+
+  <!--
+    CARA MENAMBAH FOTO:
+    1. Taruh file foto di folder "foto" (sejajar dengan index.html)
+    2. Ganti nama file pada src="foto/..." sesuai nama foto Anda
+    3. Teks di bawah foto (figcaption) bisa diganti dengan keterangan Anda
+    Jika foto belum ada, kotak akan menampilkan tulisan petunjuk.
+  -->
+
+  <main>
+
+    <!-- ========== HALAMAN 1: BERANDA (kartu ucapan) ========== -->
+    <section class="halaman hero aktif" id="beranda">
+      <div class="hati-latar" aria-hidden="true">
+        <span class="hati" style="--l:8%;--d:0s;--t:13s">♥</span>
+        <span class="hati" style="--l:24%;--d:4s;--t:10s;--u:.9rem">♥</span>
+        <span class="hati" style="--l:46%;--d:2s;--t:14s;--u:1.6rem">♥</span>
+        <span class="hati" style="--l:63%;--d:6s;--t:11s">♥</span>
+        <span class="hati" style="--l:80%;--d:1s;--t:12s;--u:1rem">♥</span>
+        <span class="hati" style="--l:92%;--d:5s;--t:15s;--u:1.4rem">♥</span>
+      </div>
+
+      <div class="kartu">
+        <p class="kartu-kecil">Untuk kamu yang paling kusayang</p>
+        <h1 class="nama">Lyraa 💕</h1>
+        <p>Kartu kecil ini kubuat khusus untukmu. Di dalamnya ada surat, kenangan, dan foto-foto kita. Buka pelan-pelan, ya.</p>
+        <a href="#surat" class="tombol">Buka suratnya</a>
+      </div>
+
+      <figure class="polaroid polaroid-hero" style="--m:3deg">
+        <div class="foto"><span>Letakkan fotomu bersama Lyraa di sini</span><img src="foto/lyraa.jpeg" alt="Foto Lyraa" onerror="this.remove()"></div>
+        <figcaption>Kamu, Cantikuu</figcaption>
+      </figure>
+    </section>
+
+    <!-- ========== HALAMAN 2: SURAT (+ yang kusuka darimu) ========== -->
+    <section class="halaman surat" id="surat">
+      <div class="judul"><h2>Surat kecil untukmu</h2><p>Dibaca sambil tersenyum, ya.</p></div>
+
+      <div class="amplop">
+        <div class="amplop-gambar" aria-hidden="true"><span>♥</span></div>
+        <article class="kertas">
+          <span class="segel" aria-hidden="true">♥</span>
+          <p class="sapaan">Lyraa sayang,</p>
+          <p>Terima kasih sudah hadir dan mewarnai hari-hariku. Tawamu jadi hal yang paling kutunggu, dan setiap cerita kita jadi kenangan yang ingin kusimpan lama.</p>
+          <p>Kartu ini sederhana, tapi semuanya datang dari hati. Semoga kamu selalu bahagia, sehat, dan tahu bahwa kamu sangat berarti buatku.</p>
+          <p class="ttd">Dengan sayang,<br><span>maniezkuu</span> 💕</p>
+        </article>
+      </div>
+
+      <div class="alasan">
+        <div class="judul"><h2>Yang kusuka darimu</h2></div>
+        <ul>
+          <li class="muncul" style="--i:0"><b>Senyummu</b><span>Bisa membuat hariku yang berat jadi ringan.</span></li>
+          <li class="muncul" style="--i:1"><b>Caramu peduli</b><span>Sederhana, tapi selalu terasa sampai ke hati.</span></li>
+          <li class="muncul" style="--i:2"><b>Tawamu</b><span>Suara yang paling ingin kudengar setiap hari.</span></li>
+          <li class="muncul" style="--i:3"><b>Sabarmu</b><span>Terima kasih sudah selalu mengerti aku.</span></li>
+        </ul>
+      </div>
+
+      <div class="pager"><a href="#momen" class="tombol tombol-garis">Lanjut ke cerita kita</a></div>
+    </section>
+
+    <!-- ========== HALAMAN 3: MOMEN ========== -->
+    <section class="halaman momen" id="momen">
+      <div class="judul"><h2>Cerita kita</h2><p>Tiga momen yang selalu kuingat.</p></div>
+      <div class="alur">
+        <article class="momen-item muncul">
+          <figure class="polaroid" style="--m:-2deg">
+            <div class="foto"><span>Foto momen pertama</span><img src="foto/momen1.jpeg" alt="Momen pertama" onerror="this.remove()"></div>
+            <figcaption>30 Januari 2026</figcaption>
+          </figure>
+          <div class="momen-teks">
+            <h3>Pertama kali kita bertemu</h3>
+            <p>Disini kita kamu mengajak ketemuan dan main walaupun cuman sebentar dan masih malu untuk berbicara tetapi aku mulai terbuka dan kamu juga mulai untuk terbuka.</p>
+          </div>
+        </article>
+        <article class="momen-item muncul">
+          <figure class="polaroid" style="--m:2deg">
+            <div class="foto"><span>Foto momen kedua</span><img src="foto/momen2.jpeg" alt="Momen kedua" onerror="this.remove()"></div>
+            <figcaption>20 Juli 2026</figcaption>
+          </figure>
+          <div class="momen-teks">
+            <h3>Hari yang paling kuingat</h3>
+            <p>Saat itu kita main bareng dan nonton film, dan muter muter bingung kemana dan akhirnya ke Pawuwon dan kita Photobooth untuk pertama kalinya.</p>
+          </div>
+        </article>
+        <article class="momen-item muncul">
+          <figure class="polaroid" style="--m:-1deg">
+            <div class="foto"><span>Foto momen ketiga</span><img src="foto/momen3.jpeg" alt="Momen ketiga" onerror="this.remove()"></div>
+            <figcaption>15 November 2026</figcaption>
+          </figure>
+          <div class="momen-teks">
+            <h3>Sampai hari ini</h3>
+            <p>Dan cerita kita masih terus berjalan. Aku ingin menambah banyak halaman lagi bersamamu seterusnya Maniezkuu.</p>
+          </div>
+        </article>
+      </div>
+      <div class="pager"><a href="#galeri" class="tombol tombol-garis">Lanjut ke galeri kita</a></div>
+    </section>
+
+    <!-- ========== HALAMAN 4: GALERI + PENUTUP ========== -->
+    <section class="halaman" id="galeri">
+      <div class="galeri">
+        <div class="judul"><h2>Galeri</h2><p>Kumpulan foto yang bikin aku tersenyum.</p></div>
+        <div class="grid">
+          <figure class="polaroid muncul" style="--m:-2deg;--i:0"><div class="foto"><span>Foto 1</span><img src="foto/galeri1.jpeg" alt="Galeri 1" onerror="this.remove()"></div><figcaption>Kenangan 1</figcaption></figure>
+          <figure class="polaroid muncul" style="--m:1.5deg;--i:1"><div class="foto"><span>Foto 2</span><img src="foto/galeri2.jpeg" alt="Galeri 2" onerror="this.remove()"></div><figcaption>Kenangan 2</figcaption></figure>
+          <figure class="polaroid muncul" style="--m:-1deg;--i:2"><div class="foto"><span>Foto 3</span><img src="foto/galeri3.jpeg" alt="Galeri 3" onerror="this.remove()"></div><figcaption>Kenangan 3</figcaption></figure>
+          <figure class="polaroid muncul" style="--m:2deg;--i:0"><div class="foto"><span>Foto 4</span><img src="foto/galeri4.jpeg" alt="Galeri 4" onerror="this.remove()"></div><figcaption>Kenangan 4</figcaption></figure>
+          <figure class="polaroid muncul" style="--m:-1.5deg;--i:1"><div class="foto"><span>Foto 5</span><img src="foto/galeri5.jpeg" alt="Galeri 5" onerror="this.remove()"></div><figcaption>Kenangan 5</figcaption></figure>
+          <figure class="polaroid muncul" style="--m:1deg;--i:2"><div class="foto"><span>Foto 6</span><img src="foto/galeri6.jpeg" alt="Galeri 6" onerror="this.remove()"></div><figcaption>Kenangan 6</figcaption></figure>
+          <figure class="polaroid muncul" style="--m:2deg;--i:0"><div class="foto"><span>Foto 7</span><img src="foto/galeri7.jpeg" alt="Galeri 7" onerror="this.remove()"></div><figcaption>Kenangan 7</figcaption></figure>
+          <figure class="polaroid muncul" style="--m:-1.5deg;--i:1"><div class="foto"><span>Foto 8</span><img src="foto/galeri8.jpeg" alt="Galeri 8" onerror="this.remove()"></div><figcaption>Kenangan 8</figcaption></figure>
+          <figure class="polaroid muncul" style="--m:1deg;--i:2"><div class="foto"><span>Foto 9</span><img src="foto/galeri9.jpeg" alt="Galeri 9" onerror="this.remove()"></div><figcaption>Kenangan 9</figcaption></figure>
+        </div>  
+      </div>
+
+      <div class="penutup muncul" id="penutup">
+        <div class="hati-latar" aria-hidden="true">
+          <span class="hati" style="--l:10%;--d:0s;--t:9s">♥</span>
+          <span class="hati" style="--l:30%;--d:3s;--t:8s;--u:.9rem">♥</span>
+          <span class="hati" style="--l:52%;--d:1s;--t:10s;--u:1.5rem">♥</span>
+          <span class="hati" style="--l:72%;--d:4s;--t:9s">♥</span>
+          <span class="hati" style="--l:90%;--d:2s;--t:11s;--u:1.1rem">♥</span>
+        </div>
+        <p class="nama nama-kecil">Aku sayang kamu, Lyraa</p>
+        <p>Terima kasih sudah jadi bagian terindah di hari-hariku.</p>
+        <button type="button" class="tombol" id="kirim-cinta">Kirim cinta 💕</button>
+        <div class="pager"><a href="#beranda" class="tombol tombol-garis">Kembali ke awal</a></div>
+        <small>Dibuat dengan sayang oleh aku untuk maniezkuu</small>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    // Tanggal lahir yang benar: 29 September (bulan dihitung dari 0 = Januari)
+    var KUNCI_TANGGAL = 29;
+    var KUNCI_BULAN = 8;
+
+    var NAMA_BULAN = ["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
+    var TAHUN_DASAR = 2026; // hanya untuk menyusun urutan hari, tidak ditampilkan
+    var bulanTampil = 0, pilihTanggal = null, pilihBulan = null;
+
+    var grid = document.getElementById("kal-grid");
+    var error = document.getElementById("login-error");
+    var popup = document.getElementById("kal-popup");
+    var buka = document.getElementById("buka-kal");
+
+    function lepaskanHati(x, y, n) {
+      for (var i = 0; i < n; i++) {
+        var s = document.createElement("span");
+        s.className = "hati-terbang";
+        s.textContent = "♥";
+        s.style.left = x + "px";
+        s.style.top = y + "px";
+        s.style.setProperty("--x", (Math.random() * 360 - 180) + "px");
+        s.style.setProperty("--y", (Math.random() * 360 - 180) + "px");
+        s.style.fontSize = (0.9 + Math.random() * 1.4) + "rem";
+        document.body.appendChild(s);
+        setTimeout(function (el) { el.remove(); }, 1300, s);
+      }
+    }
+
+    function tutupKalender() { popup.hidden = true; buka.setAttribute("aria-expanded", "false"); }
+    buka.addEventListener("click", function () {
+      popup.hidden = !popup.hidden;
+      buka.setAttribute("aria-expanded", String(!popup.hidden));
+    });
+    document.addEventListener("click", function (e) {
+      if (!popup.hidden && !e.target.closest(".kal-wrap")) tutupKalender();
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape") tutupKalender(); });
+
+    function gambarKalender() {
+      document.getElementById("bln-nama").textContent = NAMA_BULAN[bulanTampil];
+      grid.innerHTML = "";
+      var geser = (new Date(TAHUN_DASAR, bulanTampil, 1).getDay() + 6) % 7; // minggu mulai Senin
+      var jumlah = new Date(TAHUN_DASAR, bulanTampil + 1, 0).getDate();
+      for (var i = 0; i < geser; i++) grid.appendChild(document.createElement("span"));
+      for (var t = 1; t <= jumlah; t++) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.textContent = t;
+        b.dataset.t = t;
+        if (pilihBulan === bulanTampil && pilihTanggal === t) b.className = "aktif";
+        grid.appendChild(b);
+      }
+    }
+
+    grid.addEventListener("click", function (e) {
+      if (e.target.tagName !== "BUTTON") return;
+      pilihTanggal = Number(e.target.dataset.t);
+      pilihBulan = bulanTampil;
+      error.textContent = "";
+      gambarKalender();
+      buka.textContent = pilihTanggal + " " + NAMA_BULAN[pilihBulan];
+      tutupKalender();   // kalender menghilang setelah tanggal dipilih
+    });
+    document.getElementById("bln-prev").addEventListener("click", function () {
+      bulanTampil = (bulanTampil + 11) % 12; gambarKalender();
+    });
+    document.getElementById("bln-next").addEventListener("click", function () {
+      bulanTampil = (bulanTampil + 1) % 12; gambarKalender();
+    });
+
+    document.getElementById("form-login").addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (pilihTanggal === KUNCI_TANGGAL && pilihBulan === KUNCI_BULAN) {
+        var login = document.getElementById("login");
+        lepaskanHati(window.innerWidth / 2, window.innerHeight / 2, 24);
+        login.classList.add("keluar");
+        document.body.classList.remove("terkunci");
+        setTimeout(function () { login.remove(); }, 900);
+      } else {
+        error.textContent = pilihTanggal === null ? "Pilih tanggal dulu." : "Salah. Coba lagi.";
+      }
+    });
+
+    gambarKalender();
+
+    // Tombol "Kirim cinta": hati-hati kecil terbang dari tombol
+    document.getElementById("kirim-cinta").addEventListener("click", function (e) {
+      var r = e.currentTarget.getBoundingClientRect();
+      for (var i = 0; i < 14; i++) {
+        var h = document.createElement("span");
+        h.className = "hati-terbang";
+        h.textContent = "♥";
+        h.style.left = (r.left + r.width / 2) + "px";
+        h.style.top = (r.top + r.height / 2) + "px";
+        h.style.setProperty("--x", (Math.random() * 240 - 120) + "px");
+        h.style.setProperty("--y", -(80 + Math.random() * 180) + "px");
+        h.style.fontSize = (0.9 + Math.random() * 1.2) + "rem";
+        document.body.appendChild(h);
+        setTimeout(function (el) { el.remove(); }, 1300, h);
+      }
+    });
+
+    // ===== Perpindahan halaman dengan efek sendiri-sendiri =====
+    var HALAMAN = ["beranda", "surat", "momen", "galeri"];
+    var IKON = { beranda: "💕", surat: "💌", momen: "🎞️", galeri: "📸" };
+    var tirai = document.getElementById("tirai");
+    var ikonTirai = document.getElementById("tirai-ikon");
+    var sekarang = "beranda", sedang = false;
+    var kurangGerak = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    // Elemen ".muncul" baru beranimasi saat benar-benar terlihat di layar
+    var pengamat = ("IntersectionObserver" in window) ? new IntersectionObserver(function (daftar) {
+      daftar.forEach(function (d) {
+        if (d.isIntersecting) { d.target.classList.add("tampil"); pengamat.unobserve(d.target); }
+      });
+    }, { threshold: 0.2 }) : null;
+
+    function siapkanMuncul(halaman) {
+      halaman.querySelectorAll(".muncul").forEach(function (el) {
+        el.classList.remove("tampil");
+        if (pengamat) { pengamat.unobserve(el); pengamat.observe(el); } else { el.classList.add("tampil"); }
+      });
+    }
+
+    function tampilkan(nama) {
+      HALAMAN.forEach(function (h) { document.getElementById(h).classList.toggle("aktif", h === nama); });
+      document.querySelectorAll(".navbar nav a").forEach(function (a) {
+        a.classList.toggle("aktif", a.getAttribute("href") === "#" + nama);
+      });
+      var root = document.documentElement;
+      root.style.scrollBehavior = "auto";
+      window.scrollTo(0, 0);
+      root.style.scrollBehavior = "";
+      sekarang = nama;
+      siapkanMuncul(document.getElementById(nama));
+    }
+
+    function pindah(nama) {
+      if (HALAMAN.indexOf(nama) < 0 || nama === sekarang || sedang) return;
+      if (kurangGerak) { tampilkan(nama); return; }
+      sedang = true;
+      ikonTirai.textContent = IKON[nama];
+      tirai.className = "tirai jalan tirai-" + nama;       // efek tirai sesuai halaman tujuan
+      setTimeout(function () { tampilkan(nama); }, 650);    // ganti halaman saat layar tertutup
+      setTimeout(function () {
+        tirai.className = "tirai";
+        sedang = false;
+        var h = location.hash.slice(1);
+        if (HALAMAN.indexOf(h) >= 0 && h !== sekarang) pindah(h);
+      }, 1350);
+    }
+
+    window.addEventListener("hashchange", function () { pindah(location.hash.slice(1) || "beranda"); });
+    var awalHalaman = location.hash.slice(1);
+    tampilkan(HALAMAN.indexOf(awalHalaman) >= 0 ? awalHalaman : "beranda");
+  </script>
+
+</body>
+</html>
